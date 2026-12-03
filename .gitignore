@@ -1,0 +1,13 @@
+# Per-developer overrides sourced by the committed .envrc
+.envrc.local
+
+# Claude Code per-user settings (the shared .claude/settings.json IS committed)
+.claude/settings.local.json
+
+# Local env and tooling caches
+.env.local
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+.coverage
+htmlcov/
