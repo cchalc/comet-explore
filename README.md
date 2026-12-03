@@ -13,8 +13,7 @@ direnv allow && just setup
 Run `just --list` for the recipes. `just check` runs the full gate: formatting, lint, types,
 the public-lock guard, and the offline tests.
 
-The exploration plan will land in `docs/plan/`. Until then the repo holds only the harness
-skeleton.
+The seed exploration plan and its index are in `docs/plan/`. The harness is still a skeleton.
 
 ## Contributing
 
