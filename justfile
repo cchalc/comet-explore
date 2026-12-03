@@ -43,9 +43,7 @@ check: lint test
 
 # === LOCKFILE (uv.lock must reference only public PyPI; see AGENTS.md) ===
 
-# Re-lock, rewrite registry hosts to public PyPI, then verify
-#
-# Behind a proxy, set UV_FROZEN=1 in .envrc.local so syncs install from the lock without rewriting it.
+# Re-lock, rewrite hosts to public PyPI, verify (behind a proxy, UV_FROZEN=1 in .envrc.local)
 lock:
     env -u UV_FROZEN uv lock
     sed -i.bak -E -e 's#registry = "https?://[^"]+"#registry = "https://pypi.org/simple"#g' -e 's#https?://[^/"]+/packages/#https://files.pythonhosted.org/packages/#g' uv.lock
