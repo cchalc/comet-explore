@@ -4,17 +4,18 @@
 exploration" (#3, `ready-for-agent`) and charted the wayfinder map "Map: Comet 1.2 vs Databricks
 exploration" (#4) with 20 child tickets (#5 to #24), wired as GitHub sub-issues with native
 blocking edges. Added `CONTEXT.md`, moved ADR-0001 to `docs/adr/`, and added the "commit early
-and often with jj and Worktrunk" rule to AGENTS.md. Research tickets R1 to R4 were started in
-Worktrunk worktrees on `research/*` branches.
+and often with jj and Worktrunk" rule to AGENTS.md. R2, R3 and R4 were resolved and closed, with
+findings under `docs/research/` on their `research/*` branches. R1 posted findings and stays open
+until the owner runs its Maven Central checks. A new grilling ticket, WS3.0 (#25), came out of R4.
 
 **Current state:** work is on `cchalc/exploration-plan` (PR #2, stacked on PR #1). The map is an
 execution map: the destination is a Part 2 draft ready for the owner's publication decision.
-The frontier is R1 to R4 (claimed, research running) and WS0.2. Cloud tickets are HITL with an
+The frontier is WS0.2 (AFK) and WS3.0 (HITL grilling). R1 waits on the owner. Cloud tickets are HITL with an
 explicit `PROFILE`.
 
-**Next action (resume point):** read the R1 to R4 resolution comments. Run the R1 `curl` checks
-(Maven Central is blocked from the agent sandbox). Then append the four gists to the map's
-Decisions so far and take WS0.2 with `/mattpocock-skills:wayfinder` on the map.
+**Next action (resume point):** the owner runs the R1 `curl` lines (on the R1 ticket). If they
+pass, move ADR-0001 to Accepted with Iceberg 1.11.0, close R1 and add its gist to the map. Then
+run `/mattpocock-skills:wayfinder` on the map to take WS0.2, or WS3.0 with the owner.
 
 **Blockers and flags:**
 
@@ -24,3 +25,5 @@ Decisions so far and take WS0.2 with `/mattpocock-skills:wayfinder` on the map.
 - CI workflow deferred. The cchalc token lacks the `workflow` scope.
 - No license chosen yet.
 - `.isaac/` is untracked and is never committed.
+- Local research worktrees (`comet-explore.research-*`) still exist. Their branches are pushed,
+  and ticket comments link to them, so keep the remote branches.
