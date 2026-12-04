@@ -27,6 +27,11 @@ surprises to `lessons.md` (newest on top).
 
 ## Working workflow
 
+- **Always commit early and often, and always use jj and Worktrunk.** Commit each coherent step
+  as soon as `just check` passes, rather than batching a session into one commit. Use jj in the
+  primary worktree (`jj describe`, `jj commit`, `jj git push`) and Worktrunk for every other
+  branch. jj does not run Git hooks, so check the subject against the format below before each
+  jj commit. jj signs with the same SSH key as Git through repo-local `signing.*` config.
 - Worktrunk owns child worktrees and integration: `wt switch --create <branch>`, `wt list`,
   `wt merge`. The pre-merge hook in `.config/wt.toml` runs `just check`.
 - Jujutsu is colocated only in the primary worktree (`jj git init --colocate` there). Child
