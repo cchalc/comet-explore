@@ -18,7 +18,7 @@ Every source cited here is public. No non-public material was used to write this
   Serverless is excluded by documented policy.
 - The pin is Spark 4.1.3, Scala 2.13, Comet `comet-spark-spark4.1_2.13-1.2.0`, Java 17. Spark 4.0.4
   is the fallback if no Iceberg runtime exists for Spark 4.1 (open question R1). Details are in
-  [ADR-0001](../decisions/0001-spark-pin.md).
+  [ADR-0001](../adr/0001-spark-pin.md).
 - Ten experiments (E1 to E10). E2 is the hinge: whether Comet runs on Databricks at all. E5 is the
   only timing run, it runs last, and it is gated on publication terms (R4) and on correctness (E4).
 - Four research tickets (R1 to R4) block the parts of the build that depend on version and
@@ -94,7 +94,7 @@ results/                JSONL run records (schema below). Raw runs are local; su
 report/                 Hand-written SVG emitters, no plotting library. Reads results/ only
 snippets/               Article code. Each file is executed by `just snippets` before publication
                         and kept to 70 columns or fewer
-docs/decisions/         ADRs (ADR-0001 is the Spark pin)
+docs/adr/               ADRs (ADR-0001 is the Spark pin)
 docs/plan/              This plan and its index
 ```
 
