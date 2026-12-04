@@ -4,16 +4,17 @@ Rolling work list. Updated each session.
 
 ## In Progress
 
+- [ ] Research (running on a `research/*` branch): R1 version pin (Maven Central coordinates; Iceberg Spark 4.1 runtime)
+- [ ] Research (running on a `research/*` branch): R2 Comet on DBR (public record; standard-mode plugin and shuffle keys)
+- [ ] Research (running on a `research/*` branch): R3 Unity Catalog Iceberg REST and credential vending
+- [ ] Research (running on a `research/*` branch): R4 publication terms and TPC fair-use naming
 - [ ] Stacked PR for the seed plan and ADR-0001 (`cchalc/exploration-plan` on `cchalc/project-setup`)
 
 ## Next
 
-- [ ] User runs `/mattpocock-skills:to-spec` on `docs/plan/exploration-plan.md` (spec issue, `ready-for-agent`)
-- [ ] User runs `/mattpocock-skills:wayfinder` to chart WS0 to WS7 as tickets
-- [ ] WS1 research: R1 version pin (Maven Central coordinates; Iceberg Spark 4.1 runtime)
-- [ ] WS1 research: R2 Comet on DBR (public record; standard-mode plugin and shuffle keys)
-- [ ] WS1 research: R3 Unity Catalog Iceberg REST and credential vending
-- [ ] WS1 research: R4 publication terms and TPC fair-use naming
+Work comes from the map "Map: Comet 1.2 vs Databricks exploration" (#4). This list mirrors it.
+
+- [ ] Run the R1 Maven Central `curl` checks posted on the ticket, then decide ADR-0001
 - [ ] WS0.2 directory skeleton and recipes (`snippets`, `report`, `db-run`)
 - [ ] WS2.1 engine Containerfile, digest-pinned (after R1)
 - [ ] WS3.2 SF1 data generation and harness skeleton (`cometx` run, plan_parse, record, checksum)
@@ -33,5 +34,8 @@ Rolling work list. Updated each session.
 
 ## Done (recent)
 
+- [x] Map "Map: Comet 1.2 vs Databricks exploration" (#4) with 20 tickets and blocking edges (2026-12-03)
+- [x] Spec issue (#3, `ready-for-agent`) (2026-12-03)
+- [x] `CONTEXT.md` glossary; ADR-0001 moved to `docs/adr/`; AGENTS.md commit rule (2026-12-03)
 - [x] Seed exploration plan, ADR-0001 (Spark pin, proposed), plan index (2026-12-02)
 - [x] Bootstrap repo: dev standards, uv env, python-uv layout, GitHub tracker contract (2026-12-02)
